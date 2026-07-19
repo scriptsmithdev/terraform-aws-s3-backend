@@ -25,7 +25,7 @@ resource "aws_s3_bucket_server_side_encryption_configuration" "remote_state_buck
 }
 
 resource "aws_s3_bucket_public_access_block" "example" {
-    bucket = aws_s3_bucket.s3-backend.id
+    bucket = aws_s3_bucket.remote_state_bucket.id
     block_public_acls = true
     block_public_policy = true
     ignore_public_acls = true
